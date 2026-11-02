@@ -193,6 +193,38 @@
     "supplementarySource": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:kRWSkSYxWN8C"
   },
   {
+    "key": "huang-2026-data-driven-risk-fields-for-safer-end-to-end-autonomous-driving-cb0d6a28",
+    "type": "preprint",
+    "title": "Data-Driven Risk Fields for Safer End-to-End Autonomous Driving",
+    "authors": [
+      "Yuanxin Tian",
+      "Zhiyuan Liu",
+      "Jinhao Li",
+      "Liangfan Zhu",
+      "Shuai Wang",
+      "Heye Huang",
+      "Qingwen Meng",
+      "Fang Zhang",
+      "Liuzhu Tong",
+      "Zhenhua Xu",
+      "Wenhao Yu",
+      "Jianqiang Wang"
+    ],
+    "authorsDisplay": "Yuanxin Tian, Zhiyuan Liu, Jinhao Li, Liangfan Zhu, Shuai Wang, Heye Huang, Qingwen Meng, Fang Zhang, Liuzhu Tong, Zhenhua Xu, Wenhao Yu, Jianqiang Wang",
+    "year": 2026,
+    "month": 9,
+    "keywords": [],
+    "citation": "Yuanxin Tian, Zhiyuan Liu, Jinhao Li, Liangfan Zhu, Shuai Wang, Heye Huang, Qingwen Meng, Fang Zhang, Liuzhu Tong, Zhenhua Xu, Wenhao Yu, Jianqiang Wang. Data-Driven Risk Fields for Safer End-to-End Autonomous Driving. arXiv preprint arXiv:2609.10377 (2026).",
+    "venue": "arXiv preprint arXiv:2609.10377",
+    "url": "https://arxiv.org/abs/2609.10377",
+    "bibtex": "@misc{huang-2026-data-driven-risk-fields-for-safer-end-to-end-autonomous-driving-cb0d6a28,\n  title = {Data-Driven Risk Fields for Safer End-to-End Autonomous Driving},\n  author = {Yuanxin Tian and Zhiyuan Liu and Jinhao Li and Liangfan Zhu and Shuai Wang and Heye Huang and Qingwen Meng and Fang Zhang and Liuzhu Tong and Zhenhua Xu and Wenhao Yu and Jianqiang Wang},\n  year = {2026},\n  eprint = {2609.10377},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2609.10377}\n}",
+    "abstractUrl": "https://arxiv.org/abs/2609.10377",
+    "abstractAvailable": true,
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:5ugPr518TE4C",
+    "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:5ugPr518TE4C",
+    "sourceChecked": "2026-11-02"
+  },
+  {
     "key": "huang-2026-memtransfer-benchmarking-memory-beyond-matched-experience-in-embodied-decision-m",
     "type": "preprint",
     "title": "MemTransfer: Benchmarking Memory Beyond Matched Experience in Embodied Decision-Making",

@@ -1,15 +1,15 @@
 {
-  "checkedOn": "2026-10-26",
+  "checkedOn": "2026-11-02",
   "profile": "https://scholar.google.com/citations?user=BWUpn24AAAAJ&hl=en",
   "listUrl": "https://scholar.google.com/citations?user=BWUpn24AAAAJ&hl=en&cstart=0&pagesize=100&sortby=pubdate",
   "pagination": {
     "requestedPageSize": 100,
-    "retrievedRows": 94,
+    "retrievedRows": 95,
     "showMoreDisabled": true,
     "detailPagesRetrieved": 3,
-    "reusedAuditedDetails": 91
+    "reusedAuditedDetails": 92
   },
-  "included": 76,
+  "included": 77,
   "excludedNonPapers": 8,
   "mergedDuplicates": 10,
   "records": [
@@ -1361,6 +1361,19 @@
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7620642",
       "decision": "include",
       "key": "huang-2026-timbredrive-for-scalable-personalized-autonomous-driving-through-behav-d7b69270"
+    },
+    {
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:5ugPr518TE4C",
+      "title": "Data-Driven Risk Fields for Safer End-to-End Autonomous Driving",
+      "fields": {
+        "Authors": "Yuanxin Tian, Zhiyuan Liu, Jinhao Li, Liangfan Zhu, Shuai Wang, Heye Huang, Qingwen Meng, Fang Zhang, Liuzhu Tong, Zhenhua Xu, Wenhao Yu, Jianqiang Wang",
+        "Publication date": "2026/9/9",
+        "Journal": "arXiv preprint arXiv:2609.10377"
+      },
+      "abstractAvailable": true,
+      "url": "https://arxiv.org/abs/2609.10377",
+      "decision": "include",
+      "key": "huang-2026-data-driven-risk-fields-for-safer-end-to-end-autonomous-driving-cb0d6a28"
     }
   ],
   "serpApi": {
@@ -1458,10 +1471,11 @@
       "BWUpn24AAAAJ:RHpTSmoSYBkC": "952444427c5aac3f6ead069e372eb850cd7d2712ac9be525bc3213e66c025b08",
       "BWUpn24AAAAJ:nb7KW1ujOQ8C": "43856454ece0d272b3788f7dd4823683f1238ffe7a96e04752ea7e4da2c51818",
       "BWUpn24AAAAJ:cFHS6HbyZ2cC": "03d147ce2939a30837054b82b47b502e12626f8502dbbf5e10c29d026e2b3bf6",
-      "BWUpn24AAAAJ:wbdj-CoPYUoC": "e54ed1c0b6c87c9f7f8f876e71ba55d389fc265dcd6b7fce110df503558aaf83"
+      "BWUpn24AAAAJ:wbdj-CoPYUoC": "e54ed1c0b6c87c9f7f8f876e71ba55d389fc265dcd6b7fce110df503558aaf83",
+      "BWUpn24AAAAJ:5ugPr518TE4C": "c4b33cf583c94da4de93a37686521a95ce14d89a71d63ebceddca36aaa96a82c"
     },
     "pendingDetailIds": [],
-    "refreshCursor": 6,
+    "refreshCursor": 8,
     "detailCheckedOn": {
       "BWUpn24AAAAJ:p2g8aNsByqUC": "2026-10-18",
       "BWUpn24AAAAJ:Tiz5es2fbqcC": "2026-10-18",
@@ -1476,7 +1490,9 @@
       "BWUpn24AAAAJ:mvPsJ3kp5DgC": "2026-10-19",
       "BWUpn24AAAAJ:wbdj-CoPYUoC": "2026-10-26",
       "BWUpn24AAAAJ:V3AGJWp-ZtQC": "2026-10-26",
-      "BWUpn24AAAAJ:q3oQSFYPqjQC": "2026-10-26"
+      "BWUpn24AAAAJ:q3oQSFYPqjQC": "2026-11-02",
+      "BWUpn24AAAAJ:5ugPr518TE4C": "2026-11-02",
+      "BWUpn24AAAAJ:BrmTIyaxlBUC": "2026-11-02"
     }
   },
   "pendingReview": 0
