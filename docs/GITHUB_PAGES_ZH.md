@@ -103,7 +103,8 @@ git push
 | 内容                       | 文件                                             |
 | -------------------------- | ------------------------------------------------ |
 | 实验室名称、邮箱和导师链接 | `src/lib/site.ts`                                |
-| 首页、新闻                 | `src/app/page.tsx`                               |
+| 首页                       | `src/app/page.tsx`                               |
+| 新闻（每条一个 Markdown，图片放 `public/aces/news/`） | `content/news/*.md`              |
 | 研究方向                   | `src/data/research.tsx`、`src/app/research/page.tsx` |
 | Hardware                   | `src/app/hardware/page.tsx`                      |
 | 成员资料                   | `content/people/*.markdown`                      |
