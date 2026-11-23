@@ -1,15 +1,15 @@
 {
-  "checkedOn": "2026-11-02",
+  "checkedOn": "2026-11-23",
   "profile": "https://scholar.google.com/citations?user=BWUpn24AAAAJ&hl=en",
   "listUrl": "https://scholar.google.com/citations?user=BWUpn24AAAAJ&hl=en&cstart=0&pagesize=100&sortby=pubdate",
   "pagination": {
     "requestedPageSize": 100,
-    "retrievedRows": 95,
+    "retrievedRows": 96,
     "showMoreDisabled": true,
-    "detailPagesRetrieved": 3,
-    "reusedAuditedDetails": 92
+    "detailPagesRetrieved": 6,
+    "reusedAuditedDetails": 90
   },
-  "included": 77,
+  "included": 78,
   "excludedNonPapers": 8,
   "mergedDuplicates": 10,
   "records": [
@@ -917,14 +917,18 @@
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:fPk4N6BV_jEC",
       "title": "智能网联汽车架构, 功能与应用关键技术",
       "fields": {
-        "Authors": "崔明阳， 黄荷叶， 许庆， 王建强， 耿璐， 李克强",
-        "Publication date": "2022/3/15",
-        "Publisher": "清华大学学报 (自然科学版)"
+        "Authors": "Mingyang Cui, Heye Huang, Qing Xu, Jianqiang Wang, Takaaki Sekiguchi, Lu Geng, Keqiang Li",
+        "Publication date": "2022/3",
+        "Journal": "Qinghua Daxue Xuebao/Journal of Tsinghua University",
+        "Volume": "62",
+        "Issue": "3",
+        "Pages": "493-508"
       },
       "abstractAvailable": true,
       "decision": "merge",
       "retainedScholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:L8Ckcad2t8MC",
-      "reason": "Chinese title for the same Tsinghua University review article."
+      "reason": "Chinese title for the same Tsinghua University review article.",
+      "url": "https://pure.kaist.ac.kr/en/publications/%E6%99%BA%E8%83%BD%E7%BD%91%E8%81%94%E6%B1%BD%E8%BD%A6%E6%9E%B6%E6%9E%84-%E5%8A%9F%E8%83%BD%E4%B8%8E%E5%BA%94%E7%94%A8%E5%85%B3%E9%94%AE%E6%8A%80%E6%9C%AF/"
     },
     {
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:L8Ckcad2t8MC",
@@ -1109,9 +1113,9 @@
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:mB3voiENLucC",
       "title": "基于势能场虚拟力的智能网联车辆运动规划",
       "fields": {
-        "Authors": "田洪清， 丁峰， 郑讯佳， 黄荷叶， 王建强",
-        "Publication date": "2021/4/23",
-        "Journal": "汽车工程",
+        "Authors": "Hongqing Tian, Feng Ding, Xunjia Zheng, Heye Huang, Jianqiang Wang",
+        "Publication date": "2021/4/25",
+        "Journal": "Qiche Gongcheng/Automotive Engineering",
         "Volume": "43",
         "Issue": "4",
         "Pages": "518-526"
@@ -1119,7 +1123,8 @@
       "abstractAvailable": true,
       "decision": "merge",
       "retainedScholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:u9iWguZQMMsC",
-      "reason": "Chinese and English records share the same author list, volume 43, issue 4 and pages 518–526."
+      "reason": "Chinese and English records share the same author list, volume 43, issue 4 and pages 518–526.",
+      "url": "https://pure.kaist.ac.kr/en/publications/%E5%9F%BA%E4%BA%8E%E5%8A%BF%E8%83%BD%E5%9C%BA%E8%99%9A%E6%8B%9F%E5%8A%9B%E7%9A%84%E6%99%BA%E8%83%BD%E7%BD%91%E8%81%94%E8%BD%A6%E8%BE%86%E8%BF%90%E5%8A%A8%E8%A7%84%E5%88%92/"
     },
     {
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:u9iWguZQMMsC",
@@ -1153,9 +1158,9 @@
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:a0OBvERweLwC",
       "title": "越野环境下基于势能场模型的智能车概率图路径规划方法",
       "fields": {
-        "Authors": "田洪清， 王建强， 黄荷叶， 丁峰",
-        "Publication date": "2021",
-        "Journal": "兵工学报",
+        "Authors": "Hongqing Tian, Jianqiang Wang, Heye Huang, Feng Ding",
+        "Publication date": "2021/7",
+        "Journal": "Binggong Xuebao/Acta Armamentarii",
         "Volume": "42",
         "Issue": "7",
         "Pages": "1496-1505"
@@ -1163,7 +1168,8 @@
       "abstractAvailable": true,
       "decision": "merge",
       "retainedScholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:yD5IFk8b50cC",
-      "reason": "Chinese and English records share the same author list, volume 42, issue 7 and pages 1496–1505."
+      "reason": "Chinese and English records share the same author list, volume 42, issue 7 and pages 1496–1505.",
+      "url": "https://pure.kaist.ac.kr/en/publications/%E8%B6%8A%E9%87%8E%E7%8E%AF%E5%A2%83%E4%B8%8B%E5%9F%BA%E4%BA%8E%E5%8A%BF%E8%83%BD%E5%9C%BA%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%99%BA%E8%83%BD%E8%BD%A6%E6%A6%82%E7%8E%87%E5%9B%BE%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E6%96%B9%E6%B3%95/"
     },
     {
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=BWUpn24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=BWUpn24AAAAJ:yD5IFk8b50cC",
@@ -1374,6 +1380,19 @@
       "url": "https://arxiv.org/abs/2609.10377",
       "decision": "include",
       "key": "huang-2026-data-driven-risk-fields-for-safer-end-to-end-autonomous-driving-cb0d6a28"
+    },
+    {
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:bnK-pcrLprsC",
+      "title": "AgenticCity-Bench: Longitudinal Multimodal Observations of Urban Dynamics with Agentic Reasoning",
+      "fields": {
+        "Authors": "Xiaofei Yu, Kailai Sun, Yanyu Mao, Baoshen Guo, Heye Huang, Yongcai Wang, Baotong Mi, Alok Prakash, Shenhao Wang, Jinhua Zhao",
+        "Publication date": "2026/10/26",
+        "Journal": "arXiv preprint arXiv:2610.35293"
+      },
+      "abstractAvailable": true,
+      "url": "https://arxiv.org/abs/2610.35293",
+      "decision": "include",
+      "key": "huang-2026-agenticcity-bench-longitudinal-multimodal-observations-of-urban-dynami-93dab219"
     }
   ],
   "serpApi": {
@@ -1450,9 +1469,9 @@
       "BWUpn24AAAAJ:vV6vV6tmYwMC": "159ffb3650ea03b5a4b5f17dce2c12e7afa6bc1f8e09b8722c2a7c38db8b4155",
       "BWUpn24AAAAJ:Wp0gIr-vW9MC": "3a811f393886041fb25040791bb8c3cd69878da082140dec68bf0d00cdfe92f3",
       "BWUpn24AAAAJ:4DMP91E08xMC": "7bd9c3ba6802ea237b4611d090470faa8b7cdd61d13b230bca7133fa787b5b07",
-      "BWUpn24AAAAJ:mB3voiENLucC": "bf2875fe93c12e899535d5557bc15fb609dcbcdde0b6b850a9b7d0d14afeffd9",
+      "BWUpn24AAAAJ:mB3voiENLucC": "d97294478e765164289224692b4fce4ac8555f0178c5785ae4289627b87a3879",
       "BWUpn24AAAAJ:u9iWguZQMMsC": "7f6bb58ad7c998938dd609b7faf02187a32ff971cdbc55bbaf0d2384e1308c3c",
-      "BWUpn24AAAAJ:a0OBvERweLwC": "175beca174d9d69b7aa9137a78509dfd49d52532d7c21c5a519142885f9813f3",
+      "BWUpn24AAAAJ:a0OBvERweLwC": "e9895832f0c2b523ea57721a8410d584006566e22e528a35564e007995532c2b",
       "BWUpn24AAAAJ:yD5IFk8b50cC": "2084f3678228367753e54e241a107e9bc06ee9fdaeaaf960fd7862bd7e0c4e25",
       "BWUpn24AAAAJ:qUcmZB5y_30C": "a223e8a6931f19ad44cc7b1ba2ee13e18eab4cfa572bef0b435f34805a7421e6",
       "BWUpn24AAAAJ:M3ejUd6NZC8C": "2be647af37d387bdbe197c1a4b47185de380407e1753807b9ecca4cb7d70cff0",
@@ -1466,20 +1485,21 @@
       "BWUpn24AAAAJ:UeHWp8X0CEIC": "71b0a154ce7a80bc6a9824c9d7609104d9777233b83b641a48f0c27091572208",
       "BWUpn24AAAAJ:p2g8aNsByqUC": "73291f22c539934e3666a8494c03a4af94f8ee1d6e809369f206347cd7aa3ced",
       "BWUpn24AAAAJ:Tiz5es2fbqcC": "c75659ab70384ca207a0cfc8a6decb0ac759d0de7bd69654ffa9c0af2dd24442",
-      "BWUpn24AAAAJ:fPk4N6BV_jEC": "252d9c4fe65f0484c870355b42631206be89cef96d079368965b2e7bcf560c1e",
+      "BWUpn24AAAAJ:fPk4N6BV_jEC": "1a44d2cb13a9741dea28242fd70d10a523af7954f84e6ee5df7da370457c3441",
       "BWUpn24AAAAJ:4JMBOYKVnBMC": "9b9c96599721d69e70a78f39f12c7131776e59917c5ae9ddd94b244903c87607",
       "BWUpn24AAAAJ:RHpTSmoSYBkC": "952444427c5aac3f6ead069e372eb850cd7d2712ac9be525bc3213e66c025b08",
       "BWUpn24AAAAJ:nb7KW1ujOQ8C": "43856454ece0d272b3788f7dd4823683f1238ffe7a96e04752ea7e4da2c51818",
       "BWUpn24AAAAJ:cFHS6HbyZ2cC": "03d147ce2939a30837054b82b47b502e12626f8502dbbf5e10c29d026e2b3bf6",
       "BWUpn24AAAAJ:wbdj-CoPYUoC": "e54ed1c0b6c87c9f7f8f876e71ba55d389fc265dcd6b7fce110df503558aaf83",
-      "BWUpn24AAAAJ:5ugPr518TE4C": "c4b33cf583c94da4de93a37686521a95ce14d89a71d63ebceddca36aaa96a82c"
+      "BWUpn24AAAAJ:5ugPr518TE4C": "c4b33cf583c94da4de93a37686521a95ce14d89a71d63ebceddca36aaa96a82c",
+      "BWUpn24AAAAJ:bnK-pcrLprsC": "81d6e3800df69624b5f303ad6d6018a8f1c3046af005f8a567cb0058e4d165b9"
     },
     "pendingDetailIds": [],
-    "refreshCursor": 8,
+    "refreshCursor": 10,
     "detailCheckedOn": {
       "BWUpn24AAAAJ:p2g8aNsByqUC": "2026-10-18",
       "BWUpn24AAAAJ:Tiz5es2fbqcC": "2026-10-18",
-      "BWUpn24AAAAJ:fPk4N6BV_jEC": "2026-10-18",
+      "BWUpn24AAAAJ:fPk4N6BV_jEC": "2026-11-23",
       "BWUpn24AAAAJ:4JMBOYKVnBMC": "2026-10-18",
       "BWUpn24AAAAJ:RHpTSmoSYBkC": "2026-10-18",
       "BWUpn24AAAAJ:nb7KW1ujOQ8C": "2026-10-18",
@@ -1491,8 +1511,12 @@
       "BWUpn24AAAAJ:wbdj-CoPYUoC": "2026-10-26",
       "BWUpn24AAAAJ:V3AGJWp-ZtQC": "2026-10-26",
       "BWUpn24AAAAJ:q3oQSFYPqjQC": "2026-11-02",
-      "BWUpn24AAAAJ:5ugPr518TE4C": "2026-11-02",
-      "BWUpn24AAAAJ:BrmTIyaxlBUC": "2026-11-02"
+      "BWUpn24AAAAJ:5ugPr518TE4C": "2026-11-23",
+      "BWUpn24AAAAJ:BrmTIyaxlBUC": "2026-11-02",
+      "BWUpn24AAAAJ:bnK-pcrLprsC": "2026-11-23",
+      "BWUpn24AAAAJ:a0OBvERweLwC": "2026-11-23",
+      "BWUpn24AAAAJ:mB3voiENLucC": "2026-11-23",
+      "BWUpn24AAAAJ:eflP2zaiRacC": "2026-11-23"
     }
   },
   "pendingReview": 0

@@ -42,6 +42,36 @@
     "supplementarySource": "https://huangheye.github.io/#publications"
   },
   {
+    "key": "huang-2026-agenticcity-bench-longitudinal-multimodal-observations-of-urban-dynami-93dab219",
+    "type": "preprint",
+    "title": "AgenticCity-Bench: Longitudinal Multimodal Observations of Urban Dynamics with Agentic Reasoning",
+    "authors": [
+      "Xiaofei Yu",
+      "Kailai Sun",
+      "Yanyu Mao",
+      "Baoshen Guo",
+      "Heye Huang",
+      "Yongcai Wang",
+      "Baotong Mi",
+      "Alok Prakash",
+      "Shenhao Wang",
+      "Jinhua Zhao"
+    ],
+    "authorsDisplay": "Xiaofei Yu, Kailai Sun, Yanyu Mao, Baoshen Guo, Heye Huang, Yongcai Wang, Baotong Mi, Alok Prakash, Shenhao Wang, Jinhua Zhao",
+    "year": 2026,
+    "month": 10,
+    "keywords": [],
+    "citation": "Xiaofei Yu, Kailai Sun, Yanyu Mao, Baoshen Guo, Heye Huang, Yongcai Wang, Baotong Mi, Alok Prakash, Shenhao Wang, Jinhua Zhao. AgenticCity-Bench: Longitudinal Multimodal Observations of Urban Dynamics with Agentic Reasoning. arXiv preprint arXiv:2610.35293 (2026).",
+    "venue": "arXiv preprint arXiv:2610.35293",
+    "url": "https://arxiv.org/abs/2610.35293",
+    "bibtex": "@misc{huang-2026-agenticcity-bench-longitudinal-multimodal-observations-of-urban-dynami-93dab219,\n  title = {AgenticCity-Bench: Longitudinal Multimodal Observations of Urban Dynamics with Agentic Reasoning},\n  author = {Xiaofei Yu and Kailai Sun and Yanyu Mao and Baoshen Guo and Heye Huang and Yongcai Wang and Baotong Mi and Alok Prakash and Shenhao Wang and Jinhua Zhao},\n  year = {2026},\n  eprint = {2610.35293},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2610.35293}\n}",
+    "abstractUrl": "https://arxiv.org/abs/2610.35293",
+    "abstractAvailable": true,
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:bnK-pcrLprsC",
+    "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:bnK-pcrLprsC",
+    "sourceChecked": "2026-11-23"
+  },
+  {
     "key": "huang-2026-rs-mamba-temporal-state-space-modeling-for-single-image-rolling-shutter-deblurri",
     "type": "publication",
     "title": "RS-Mamba: Temporal State Space Modeling for Single-Image Rolling Shutter Deblurring",
