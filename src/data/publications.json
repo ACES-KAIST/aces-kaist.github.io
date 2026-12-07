@@ -1,5 +1,34 @@
 [
   {
+    "key": "huang-2027-hierarchical-control-framework-integrating-large-language-models-with--1ecce505",
+    "type": "publication",
+    "title": "Hierarchical control framework integrating large language models with reinforcement learning for decarbonized HVAC operation",
+    "authors": [
+      "Dianyu Zhong",
+      "Tian Xing",
+      "Kailai Sun",
+      "Xu Yang",
+      "Heye Huang",
+      "Irfan Qaisar",
+      "Tinggang Jia",
+      "Shaobo Wang",
+      "Qianchuan Zhao"
+    ],
+    "authorsDisplay": "Dianyu Zhong, Tian Xing, Kailai Sun, Xu Yang, Heye Huang, Irfan Qaisar, Tinggang Jia, Shaobo Wang, Qianchuan Zhao",
+    "year": 2027,
+    "month": 1,
+    "keywords": [],
+    "citation": "Dianyu Zhong, Tian Xing, Kailai Sun, Xu Yang, Heye Huang, Irfan Qaisar, Tinggang Jia, Shaobo Wang, Qianchuan Zhao. Hierarchical control framework integrating large language models with reinforcement learning for decarbonized HVAC operation. Advanced Engineering Informatics 77, 105490 (2027).",
+    "venue": "Advanced Engineering Informatics",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1474034626011821",
+    "bibtex": "@article{huang-2027-hierarchical-control-framework-integrating-large-language-models-with--1ecce505,\n  title = {Hierarchical control framework integrating large language models with reinforcement learning for decarbonized HVAC operation},\n  author = {Dianyu Zhong and Tian Xing and Kailai Sun and Xu Yang and Heye Huang and Irfan Qaisar and Tinggang Jia and Shaobo Wang and Qianchuan Zhao},\n  year = {2027},\n  journal = {Advanced Engineering Informatics},\n  volume = {77},\n  pages = {105490},\n  url = {https://www.sciencedirect.com/science/article/pii/S1474034626011821}\n}",
+    "abstractUrl": "https://www.sciencedirect.com/science/article/pii/S1474034626011821",
+    "abstractAvailable": true,
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:AXPGKjj_ei8C",
+    "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=BWUpn24AAAAJ&citation_for_view=BWUpn24AAAAJ:AXPGKjj_ei8C",
+    "sourceChecked": "2026-12-07"
+  },
+  {
     "key": "huang-2026-continualdrive-a-deployment-anchored-multi-axis-benchmark-for-continua-1277aa05",
     "type": "preprint",
     "title": "ContinualDrive: A Deployment-Anchored, Multi-Axis Benchmark for Continual Updates of Learned Driving Planners",
