@@ -4,14 +4,16 @@ The Hardware page is maintained in `src/app/hardware/page.tsx`. Its four entries
 
 ## Images
 
-| Entry                 | Website asset                             | Original image                                                                              |
-| --------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Unitree G1 Humanoid   | `public/hardware/humanoid.png`            | Existing Stanford ASL template photograph; replace when the lab provides its G1 photograph. |
-| Unitree Go2 Quadruped | `public/hardware/unitree-go2.webp`        | Existing Stanford ASL template photograph, `public/hardware/quad.png`.                      |
-| Autonomous Vehicle    | `public/hardware/autonomous-vehicle.webp` | User-provided `../LabDevice/图片 1.png`.                                                    |
-| Driving Simulator     | `public/hardware/driving-simulator.webp`  | User-provided `../LabDevice/图片 2.png`.                                                    |
+| Entry                 | Website asset                                   | Original image                                                                              |
+| --------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Unitree G1 Humanoid   | `public/hardware/humanoid.png`                  | Existing Stanford ASL template photograph; replace when the lab provides its G1 photograph. |
+| Unitree Go2 Quadruped | `public/hardware/unitree-go2.webp`              | Existing Stanford ASL template photograph, `public/hardware/quad.png`.                      |
+| Autonomous Vehicle    | `public/hardware/kaist-autonomous-shuttle.webp` | KAIST News Center photograph (see below).                                                   |
+| Driving Simulator     | `public/hardware/driving-simulator.webp`        | User-provided `../LabDevice/图片 2.png`.                                                    |
 
-The two user-provided photographs were identified by visual inspection. Their full framing is preserved. The WebP files were generated with Sharp at quality 88, with a maximum width of 1440 px and height of 1600 px, without enlargement. The original files are unchanged. No image content was generated, removed, or retouched.
+The Autonomous Vehicle photograph replaced the lab's indoor vehicle photograph on 2026-12-17, at the lab's request for a KAIST vehicle. It is the second photograph in the KAIST News Center article [Mobility 2025 Technology Demonstration Day Held... Commercialization Achievements Unveiled](https://news.kaist.ac.kr/newsen/html/news/?mode=V&mng_no=52371) (PR Office, 2025-09-24), captioned there as the remote-controlled autonomous vehicle developed by Professor In-hee (Inhi) Kim. It shows the vehicle outside the KAIST Mobility Research Institute during the demonstration day on 2025-09-23. It is not an ACES Lab vehicle, so the page text stays general. The 800 × 533 source was converted to WebP at quality 88 without enlargement; the homepage card crops it with `object-position: 72% center` to keep the shuttle in frame. The previous photograph is still in `../LabDevice/图片 1.png` and in git history as `public/hardware/autonomous-vehicle.webp`.
+
+The driving simulator photograph was identified by visual inspection. Its full framing is preserved. The WebP file was generated with Sharp at quality 88, with a maximum width of 1440 px and height of 1600 px, without enlargement. The original file is unchanged. No image content was generated, removed, or retouched.
 
 The G1 and Go2 photographs are reference images from the original template. They do not document the lab's robot configurations or facilities. Source records are kept here rather than displayed as captions on the page.
 

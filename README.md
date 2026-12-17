@@ -39,4 +39,4 @@ The homepage hero (`src/components/risk-field/`) is a canvas simulation of a sig
 
 The homepage and Research page share their direction names and descriptions in `src/data/research.tsx`, based on the lab introduction poster supplied on 18 October 2026. Research 1 uses the LEAD video from Heye Huang’s homepage; Research 2 uses the Risk-Controllable Multi-View Diffusion figure; Research 3 uses the embodied-agent animation, now with a light palette.
 
-Hardware includes the G1 and Go2 reference photographs from the original template, plus the lab's autonomous vehicle and driving simulator photographs. Asset sources and description scope are recorded in [Hardware maintenance](docs/HARDWARE.md). Original license terms remain in [LICENSE.md](LICENSE.md).
+Hardware includes the G1 and Go2 reference photographs from the original template, a KAIST News Center photograph of an autonomous vehicle at the KAIST Mobility Research Institute, and the lab's driving simulator photograph. Asset sources and description scope are recorded in [Hardware maintenance](docs/HARDWARE.md). Original license terms remain in [LICENSE.md](LICENSE.md).

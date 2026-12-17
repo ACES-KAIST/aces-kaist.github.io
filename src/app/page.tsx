@@ -185,7 +185,13 @@ function Platforms() {
                     alt={platform.alt}
                     loading="lazy"
                     className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-105"
-                    style={'landscapeCrop' in platform ? { objectPosition: 'center 80%' } : undefined}
+                    style={
+                      'landscapeCrop' in platform
+                        ? { objectPosition: 'center 80%' }
+                        : 'cardPosition' in platform
+                          ? { objectPosition: platform.cardPosition }
+                          : undefined
+                    }
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-navy-950 via-navy-950/30 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-5">

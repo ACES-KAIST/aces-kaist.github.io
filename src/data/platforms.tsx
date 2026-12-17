@@ -62,10 +62,12 @@ export const platforms = [
     short: 'Autonomous vehicle',
     title: 'Autonomous Vehicle',
     category: 'Autonomous driving',
-    image: '/hardware/autonomous-vehicle.webp',
-    alt: 'White autonomous vehicle with roof-mounted sensors, photographed indoors.',
-    width: 1410,
-    height: 918,
+    image: '/hardware/kaist-autonomous-shuttle.webp',
+    alt: 'Autonomous shuttle parked in front of the KAIST Mobility Research Institute building.',
+    width: 800,
+    height: 533,
+    // Keeps the shuttle, not the building entrance, in the homepage's portrait card.
+    cardPosition: '72% center',
     paragraphs: [
       <>
         An autonomous vehicle brings{' '}

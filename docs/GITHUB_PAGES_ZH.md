@@ -133,7 +133,7 @@ git push
 
 Contact 页的实验室房间 F335 由实验室确认（2026-10-18）；Building F、193 Munji-ro 的校区地址来自 [学校地图页](https://mo.kaist.ac.kr/en/graduate-school-introduction/map/)，邮编 34051 可在 [KAIST ITVC 地址页](https://itvc.kaist.ac.kr/esub0104)核对。实验室位于 Building F 三楼 F335，访问前请通过邮件联系。
 
-首页和 Research 共用 `src/data/research.tsx` 中的方向名称、顺序与介绍，内容依据实验室于 2026-10-18 提供的介绍海报。Research 1 使用导师主页的 [LEAD 视频](https://huangheye.github.io/assets/publications/thumbs/lead.mp4)，本地文件为 `public/aces/research/lead.mp4`；Research 2 使用与首页相同的 Risk-Controllable Multi-View Diffusion 图片；Research 3 使用保留动画逻辑的浅色智能体示意图。三个方向的区域背景均为白色。Research 标题区背景以及 G1、Go2 参考照片保留自 Stanford ASL 模板。Autonomous Vehicle 和 Driving Simulator 照片来自实验室本地文件。设备素材来源和描述范围见 [HARDWARE.md](HARDWARE.md)，页面不显示来源字幕。
+首页和 Research 共用 `src/data/research.tsx` 中的方向名称、顺序与介绍，内容依据实验室于 2026-10-18 提供的介绍海报。Research 1 使用导师主页的 [LEAD 视频](https://huangheye.github.io/assets/publications/thumbs/lead.mp4)，本地文件为 `public/aces/research/lead.mp4`；Research 2 使用与首页相同的 Risk-Controllable Multi-View Diffusion 图片；Research 3 使用保留动画逻辑的浅色智能体示意图。三个方向的区域背景均为白色。Research 标题区背景以及 G1、Go2 参考照片保留自 Stanford ASL 模板。Autonomous Vehicle 照片来自 KAIST News Center 报道中 KAIST Mobility Research Institute 的自动驾驶车辆（2026-12-17 应实验室要求替换），Driving Simulator 照片来自实验室本地文件。设备素材来源和描述范围见 [HARDWARE.md](HARDWARE.md)，页面不显示来源字幕。
 
 原仓库的 `LICENSE.md` 是 Tailwind Plus 许可，不是 MIT 许可；已原样保留。公开发布前请确认你们具有使用该模板和保留素材的授权；来源标注不能替代授权。
 
